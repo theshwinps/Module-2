@@ -1,19 +1,25 @@
-# Functions in Python: Modulo Calculator
+# Built-in Functions -Binary Conversion Using Built-in Functions in Python
 
 ## 🎯 Aim
-To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
+To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
 
 ## 🧠 Algorithm
-1. Define a function called `result` that takes two arguments `a` and `b`.
-2. Inside the function, compute the modulo using `a % b`.
-3. Print the result of the modulo operation.
-4. Get two integer inputs from the user.
-5. Call the `result` function with the user-provided values.
+1. Assign the value `16` to a variable `a`.
+2. Use the built-in `bin()` function to convert the number to binary.
+3. Print the result.
 
 ## 🧾 Program
 
-Add code Here
+a = 16
+
+binary_result = bin(a)
+
+print(binary_result)
+
+Output
 
 ## Output
+<img width="140" height="42" alt="749461101-cb81bc99-720f-4ea5-a9ec-c6328eb6baec" src="https://github.com/user-attachments/assets/7068bc38-c23e-4580-803d-36d9759208c1" />
 
 ## Result
+program has been executed successfully
